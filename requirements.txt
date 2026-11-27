@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+curl_cffi>=0.7
+beautifulsoup4>=4.12
+lxml>=5.0
+cryptography>=42.0
+pydantic>=2.7
+cloudscraper>=1.2.71
+requests>=2.31
